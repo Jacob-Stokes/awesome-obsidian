@@ -91,13 +91,14 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 
 ### Calendar & Daily Notes
 
-* **[Calendar](https://github.com/liamcain/obsidian-calendar-plugin)** `⭐` — Minimalist sidebar calendar widget for jumping between Daily and Weekly notes.
+* **[Calendar](https://github.com/liamcain/obsidian-calendar-plugin)** `⭐` — Minimalist sidebar calendar widget for jumping between Daily and Weekly notes. *(See also **Calendar Plus** for an actively maintained evolution.)*
 * **[Periodic Notes](https://github.com/liamcain/obsidian-periodic-notes)** `⭐` — Extends core Daily Notes with Weekly, Monthly, Quarterly, and Yearly review notes.
 * **[Journals](https://github.com/srg-kostyrko/obsidian-journal)** — Multi-journal manager supporting custom schedules, calendar views, and chronological timelines.
-* **[Natural Language Dates](https://github.com/argenos/nldates-obsidian)** — Parse human-readable dates (`@today`, `@next monday`, `@in 2 weeks`) into linked dates.
+* **[Natural Language Dates](https://github.com/argenos/nldates-obsidian)** — Parse human-readable dates (`@today`, `@next monday`, `@in 2 weeks`) into linked dates. ⚠️ Original is unmaintained; use the [community fork](https://github.com/community-archive/nldates) or [nldates-redux](https://github.com/tbergeron/obsidian-nldates-redux).
 * **[Heatmap Calendar](https://github.com/Richardsl/heatmap-calendar-obsidian)** — Render GitHub-style contribution heatmaps for habits, workouts, or daily word counts.
 * **[Tracker](https://github.com/pyrochlore/obsidian-tracker)** — Collect numeric metrics or habit occurrences from notes and plot line charts, bar graphs, and heatmaps.
 * **[Chronology](https://github.com/Canna71/obsidian-chronology)** — Browse your vault's created and modified notes along an interactive timeline.
+* * **[Calendar Plus](https://github.com/mattmaiorana/calendar-plus)** — Actively maintained evolution of the Calendar plugin with extended features.
 
 ### Knowledge Management & PKM
 
@@ -121,6 +122,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 * **[Mermaid Tools](https://github.com/dartungar/obsidian-mermaid)** — Adds a visual helper toolbar for inserting and editing Mermaid.js syntax.
 * **[PlantUML](https://github.com/joethei/obsidian-plantuml)** — Render UML sequence, class, and component diagrams directly from code blocks.
 * **[Easy TikZ](https://community.obsidian.md/plugins/easy-tikz)** — Render LaTeX TikZ diagrams, mathematical plots, and vector graphics directly in your notes.
+* **[Handwriting](https://community.obsidian.md/plugins/handwriting)** — Handwritten note-taking plugin optimized for mobile and tablet input.
 
 ### Editor & Writing Enhancements
 
@@ -138,12 +140,14 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 * **[LanguageTool Integration](https://github.com/Clemens-E/obsidian-languagetool-plugin)** — Grammar, spellcheck, and style suggestions inside the editor.
 * **[Creases](https://github.com/liamcain/obsidian-creases)** — Granular folding commands and fold markers for headings and lists.
 * **[StoryLine](https://github.com/PixeroJan/obsidian-storyline)** — Book-planning workspace with corkboard, timeline, plotlines, and character tracking for long-form fiction. *Caveat: character relationships don't sync bidirectionally, so the cast list has to be maintained by hand.*
+* **[Doubleshift](https://community.obsidian.md/plugins/obsidian-doubleshift)** — Trigger commands by double-pressing a modifier key (e.g. Shift+Shift).
+
 
 ### UI, Layout & Navigation
 
 * **[Iconize](https://github.com/FlorianWoelki/obsidian-iconize)** `⭐` — Add icons (Lucide, FontAwesome, Remix, custom SVGs) to folders, files, and tabs.
 * **[Hover Editor](https://github.com/nothingislost/obsidian-hover-editor)** `⭐` — Converts the page preview popover into a full, editable, pinnable, and resizable floating window.
-* **[Banners](https://github.com/noatpad/obsidian-banners)** — Add Notion-style cover banner images and page icons to notes.
+* **[Banners](https://github.com/noatpad/obsidian-banners)** — Add Notion-style cover banner images and page icons to notes. ⚠️ Reportedly broken for some users after an update; consider **Banners Reloaded**.
 * **[Minimal Theme Settings](https://github.com/kepano/obsidian-minimal-settings)** — Companion plugin for the Minimal theme to toggle color schemes, fonts, and card grids.
 * **[File Tree Alternative](https://github.com/ozntel/file-tree-alternative)** — Splits the File Explorer into a two-pane folder + file list layout (similar to Ulysses or Bear).
 * **[Quiet Outline](https://github.com/guopenghui/obsidian-quiet-outline)** — Searchable, auto-expanding Table of Contents sidebar that tracks your scroll position.
@@ -153,6 +157,8 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 * **[Home Tab](https://github.com/olrenso/obsidian-home-tab)** — Replaces blank new tabs with a browser-style search bar and recent/pinned files.
 * **[MAKE.md](https://github.com/Make-md/makemd)** — Reimagines Obsidian with Notion-like spaces, flow blocks, and visual navigation.
 *  **[Note Toolbar](https://github.com/chrisgurney/obsidian-note-toolbar)** — Attach customizable toolbars to individual notes, folders, or the whole vault, with buttons that run commands, open links, or insert text. Works on mobile.
+* **[Notebook Navigator](https://github.com/johannrichard/obsidian-notebook-navigator)** — Sidebar notebook-style navigation with nested folders, drag-and-drop, and quick note creation.
+* **[Banners Reloaded](https://github.com/johnny091/obsidian-banners-reloaded)** — Maintained fork of Banners with cover images and page icons; recommended over the original (which broke after an update).
 
 ### Data, Databases & Spreadsheets
 
@@ -305,6 +311,7 @@ Explore ready-made architectures to learn PKM workflows by example.
 * **[PARA Starter Kit](https://github.com/cotemaxime/obsidian-para-starter-kit)** — Pre-built vault structured around Tiago Forte's *Projects, Areas, Resources, Archives* framework.
 * **[Obsidian Template Hub](https://github.com/groepl/Obsidian-Templates)** — Community repository of templates for daily logs, book notes, meeting minutes, and Zettelkasten cards.
 * **[SlRvb's MediaDB & Journaling Setups](https://github.com/SlRvb/Obsidian--ITS-Theme)** — Worked examples for tracking movies, games, books, and daily journals.
+* **[Cyanvoxel's Starter Vault](https://github.com/cyanvoxel/obsidian-starter-vault)** — Starter vault with companion CSS snippets for a polished out-of-the-box setup.
 
 ---
 
