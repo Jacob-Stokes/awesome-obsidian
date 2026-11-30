@@ -177,6 +177,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 * **[Whisper](https://github.com/nikdanilov/whisper-obsidian-plugin)** — Record voice notes and transcribe them straight into Markdown using Whisper speech-to-text.
 * **[Local REST API](https://github.com/coddingtonbear/obsidian-local-rest-api)** `🖥️` — Exposes a local HTTPS API allowing external scripts, n8n, Raycast, and AI agents to read/write notes safely.
 * **[Shell Commands](https://github.com/Taitava/obsidian-shellcommands)** `🖥️` — Run OS terminal commands and custom scripts from Obsidian hotkeys or file events.
+* **[BulkPublish](https://github.com/azeemkafridi/obsidian-bulkpublish)** — Publish or schedule the current note or a selection to 15 social networks through BulkPublish, with channels set in frontmatter and embedded images uploaded with the post.
 
 ### Read-It-Later, Citations & Sync
 
