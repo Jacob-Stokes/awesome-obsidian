@@ -188,6 +188,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 * **[Self-hosted LiveSync](https://github.com/vrtmrz/obsidian-livesync)** — Real-time, end-to-end encrypted synchronization powered by self-hosted CouchDB.
 * **[Obsidian Git](https://github.com/Vinzent03/obsidian-git)** `⭐` — Automated Git commits, pulls, and pushes to back up and version-control your vault on GitHub/GitLab.
 * **[Slurp](https://github.com/inhumantsar/slurp)** — Paste any URL to download the article as clean, formatted Markdown directly into your note.
+* **[specgit for Obsidian](https://github.com/fnfirst/specgit-obsidian)** — Live multiplayer editing, background sync to draft reviews, inline GitHub pull request comments, and free vault upload to a GitHub repository.
 
 ### Academic, Math & Science
 
