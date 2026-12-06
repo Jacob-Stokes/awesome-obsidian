@@ -208,6 +208,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 * **[Local Images Plus](https://github.com/Sergei-Korneev/obsidian-local-images-plus)** — Downloads external web images referenced in notes into local folders to prevent link rot.
 * **[Clear Unused Images](https://github.com/ozntel/oz-clear-unused-images-obsidian)** — Scans your vault for orphaned images and attachments no longer linked anywhere.
 * **[Media Extended](https://github.com/PKM-er/media-extended)** — Embed YouTube, Vimeo, and local videos with clickable timestamp links and playback speed controls.
+* **[YouTube Transcript](https://github.com/tubeagentkit/youtube-transcript-obsidian)** — Inserts a YouTube video's transcript at the cursor or creates a new note with source, channel and language properties, with optional clickable timestamps; requires a getyoutubetranscript.com API key.
 
 ### Developer & Code Tools
 
