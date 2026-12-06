@@ -294,14 +294,15 @@ Tools outside Obsidian that integrate with your vault via URIs, local files, or 
 
 Migrate existing archives into clean Obsidian-compatible Markdown.
 
-* **[Yarle (Yet Another Rope Ladder from Evernote)](https://github.com/akosbalasko/yarle)** `⭐` — The gold-standard converter for `.enex` exports, preserving tags, creation dates, attachments, and internal links.
-* **[Notion-to-Obsidian](https://github.com/connertennery/Notion-to-Obsidian-Converter)** — Strips Notion UUID hashes from filenames and links while fixing CSV databases.
-* **[keep-it-markdown (KIM)](https://github.com/djsudduth/keep-it-markdown)** — Converts Google Keep exports and notes into frontmatter-tagged Markdown.
 * **[ChatGPT & Claude JSON to Markdown](https://github.com/oneguo-boop/chatgpt-claude-json-to-markdown)** — 100% offline, zero-dependency browser converter that turns official ChatGPT export `.zip` / `conversations.json` and Claude archives into Obsidian Markdown with YAML frontmatter.
-* **[KeepThread](https://keepthread.jianlanzhiwei.com)** — 100% local Chrome & Edge extension (File System Access API, zero cloud, no `<all_urls>`) that exports and losslessly re-syncs ChatGPT, Claude, Gemini, Perplexity, DeepSeek, Grok, Kimi, and GLM threads straight into your Obsidian Vault while preserving handwritten notes, custom YAML, `#tags`, and `[[backlinks]]`.
 * **[DayOne JSON to MD](https://github.com/QuantumMobile/DayOne-JSON-to-MD)** — Migrates Day One journal entries, locations, weather metadata, and photos.
 * **[Goodsidian](https://github.com/selfire1/goodsidian)** — Syncs your Goodreads shelves, ratings, and reviews into structured book notes.
+* **[keep-it-markdown (KIM)](https://github.com/djsudduth/keep-it-markdown)** — Converts Google Keep exports and notes into frontmatter-tagged Markdown.
+* **[KeepThread](https://keepthread.jianlanzhiwei.com)** — 100% local Chrome & Edge extension (File System Access API, zero cloud, no `<all_urls>`) that exports and losslessly re-syncs ChatGPT, Claude, Gemini, Perplexity, DeepSeek, Grok, Kimi, and GLM threads straight into your Obsidian Vault while preserving handwritten notes, custom YAML, `#tags`, and `[[backlinks]]`.
+* [**Kunavo ChatGPT Export to Markdown**](https://kunavo.com/tools/chatgpt-export-to-markdown) — Free browser converter for extracted ChatGPT conversation JSON, with saved-branch selection and one-conversation-at-a-time reading for files over 512 MiB.
+* **[Notion-to-Obsidian](https://github.com/connertennery/Notion-to-Obsidian-Converter)** — Strips Notion UUID hashes from filenames and links while fixing CSV databases.
 * **[Readwise / Zotero / Hypothesis Scripts](https://github.com/out-of-cheese-error/gooseberry)** — CLI tools (`gooseberry`, etc.) to pull web annotations into Markdown.
+* **[Yarle (Yet Another Rope Ladder from Evernote)](https://github.com/akosbalasko/yarle)** `⭐` — The gold-standard converter for `.enex` exports, preserving tags, creation dates, attachments, and internal links.
 
 ---
 
