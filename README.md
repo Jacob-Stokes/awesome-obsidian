@@ -303,6 +303,7 @@ Migrate existing archives into clean Obsidian-compatible Markdown.
 * **[DayOne JSON to MD](https://github.com/QuantumMobile/DayOne-JSON-to-MD)** — Migrates Day One journal entries, locations, weather metadata, and photos.
 * **[Goodsidian](https://github.com/selfire1/goodsidian)** — Syncs your Goodreads shelves, ratings, and reviews into structured book notes.
 * **[Readwise / Zotero / Hypothesis Scripts](https://github.com/out-of-cheese-error/gooseberry)** — CLI tools (`gooseberry`, etc.) to pull web annotations into Markdown.
+* **[PodLocal](https://github.com/JinghaoZhao/podlocal)** — Local-first Apple Silicon podcast transcriber and interactive reader that exports structured bilingual notes, mindmaps, and timestamped transcripts directly to Obsidian Markdown.
 
 ---
 
