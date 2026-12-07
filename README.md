@@ -136,7 +136,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 * **[Auto Link Title](https://github.com/zolrath/obsidian-auto-link-title)** — Automatically fetches the webpage title when pasting raw URLs.
 * **[Paste URL into selection](https://github.com/denolehov/obsidian-url-into-selection)** — Pasting a URL over highlighted text wraps it automatically as `[selection](url)`.
 * **[Novel Word Count](https://github.com/isaaclyman/novel-word-count-obsidian)** — Displays word, character, and page counts next to files and folders in the File Explorer.
-* **[Better Word Count](https://github.com/lukeleppan/better-word-count)** — Accurate live word/character counts for selections while ignoring frontmatter and comments.
+* **[Better Word Count](https://github.com/lukeleppan/better-word-count)** — Accurate live word/character counts for selections while ignoring frontmatter and comments. ⚠️ Original is unmaintained; One possible alternative is [Better Better Word Count](https://community.obsidian.md/plugins/better-better-word-count).
 * **[LanguageTool Integration](https://github.com/Clemens-E/obsidian-languagetool-plugin)** — Grammar, spellcheck, and style suggestions inside the editor.
 * **[Creases](https://github.com/liamcain/obsidian-creases)** — Granular folding commands and fold markers for headings and lists.
 * **[StoryLine](https://github.com/PixeroJan/obsidian-storyline)** — Book-planning workspace with corkboard, timeline, plotlines, and character tracking for long-form fiction. *Caveat: character relationships don't sync bidirectionally, so the cast list has to be maintained by hand.*
