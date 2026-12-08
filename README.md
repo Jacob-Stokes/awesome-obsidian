@@ -136,7 +136,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 * **[Auto Link Title](https://github.com/zolrath/obsidian-auto-link-title)** — Automatically fetches the webpage title when pasting raw URLs.
 * **[Paste URL into selection](https://github.com/denolehov/obsidian-url-into-selection)** — Pasting a URL over highlighted text wraps it automatically as `[selection](url)`.
 * **[Novel Word Count](https://github.com/isaaclyman/novel-word-count-obsidian)** — Displays word, character, and page counts next to files and folders in the File Explorer.
-* **[Better Word Count](https://github.com/lukeleppan/better-word-count)** — Accurate live word/character counts for selections while ignoring frontmatter and comments.
+* **[Better Word Count](https://github.com/lukeleppan/better-word-count)** — Accurate live word/character counts for selections while ignoring frontmatter and comments. ⚠️ Original is unmaintained; One possible alternative is [Better Better Word Count](https://community.obsidian.md/plugins/better-better-word-count).
 * **[LanguageTool Integration](https://github.com/Clemens-E/obsidian-languagetool-plugin)** — Grammar, spellcheck, and style suggestions inside the editor.
 * **[Creases](https://github.com/liamcain/obsidian-creases)** — Granular folding commands and fold markers for headings and lists.
 * **[StoryLine](https://github.com/PixeroJan/obsidian-storyline)** — Book-planning workspace with corkboard, timeline, plotlines, and character tracking for long-form fiction. *Caveat: character relationships don't sync bidirectionally, so the cast list has to be maintained by hand.*
@@ -179,6 +179,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 * **[Local REST API](https://github.com/coddingtonbear/obsidian-local-rest-api)** `🖥️` — Exposes a local HTTPS API allowing external scripts, n8n, Raycast, and AI agents to read/write notes safely.
 * **[Shell Commands](https://github.com/Taitava/obsidian-shellcommands)** `🖥️` — Run OS terminal commands and custom scripts from Obsidian hotkeys or file events.
 * **[BulkPublish](https://github.com/azeemkafridi/obsidian-bulkpublish)** — Publish or schedule the current note or a selection to 15 social networks through BulkPublish, with channels set in frontmatter and embedded images uploaded with the post.
+* **[Chat to Markdown for Obsidian](https://github.com/artyomshimanski/obsidian-chat-to-markdown)** — Renders the Claude dashboards and ChatGPT interactive answers that the Chat to Markdown extension saves as HTML inside the note, in a sandboxed frame, and shows the extension's sync markers as short labels in Live Preview.
 
 ### Read-It-Later, Citations & Sync
 
@@ -294,15 +295,18 @@ Tools outside Obsidian that integrate with your vault via URIs, local files, or 
 
 Migrate existing archives into clean Obsidian-compatible Markdown.
 
+* **[Yarle (Yet Another Rope Ladder from Evernote)](https://github.com/akosbalasko/yarle)** `⭐` — The gold-standard converter for `.enex` exports, preserving tags, creation dates, attachments, and internal links.
+* **[Notion-to-Obsidian](https://github.com/connertennery/Notion-to-Obsidian-Converter)** — Strips Notion UUID hashes from filenames and links while fixing CSV databases.
+* **[keep-it-markdown (KIM)](https://github.com/djsudduth/keep-it-markdown)** — Converts Google Keep exports and notes into frontmatter-tagged Markdown.
+* **[Chat to Markdown](https://chattomarkdown.com)** — Chrome extension that saves ChatGPT, Claude, Gemini and other AI chats as Markdown notes in your vault, with properties for title, model, dates and tags, and updates the same note when a chat continues. Free plan with a chat limit, paid plan for full history.
 * **[ChatGPT & Claude JSON to Markdown](https://github.com/oneguo-boop/chatgpt-claude-json-to-markdown)** — 100% offline, zero-dependency browser converter that turns official ChatGPT export `.zip` / `conversations.json` and Claude archives into Obsidian Markdown with YAML frontmatter.
+* **[KeepThread](https://keepthread.jianlanzhiwei.com)** — 100% local Chrome & Edge extension (File System Access API, zero cloud, no `<all_urls>`) that exports and losslessly re-syncs ChatGPT, Claude, Gemini, Perplexity, DeepSeek, Grok, Kimi, and GLM threads straight into your Obsidian Vault while preserving handwritten notes, custom YAML, `#tags`, and `[[backlinks]]`.
+* **[PageToMD](https://microsoftedge.microsoft.com/addons/detail/oeffejidgackdoldkcnkekgbmcpmbmdd)** — Microsoft Edge extension that clips web pages, including WeChat articles, to clean local Markdown files for an Obsidian vault, with no account and no uploads.
 * **[DayOne JSON to MD](https://github.com/QuantumMobile/DayOne-JSON-to-MD)** — Migrates Day One journal entries, locations, weather metadata, and photos.
 * **[Goodsidian](https://github.com/selfire1/goodsidian)** — Syncs your Goodreads shelves, ratings, and reviews into structured book notes.
-* **[keep-it-markdown (KIM)](https://github.com/djsudduth/keep-it-markdown)** — Converts Google Keep exports and notes into frontmatter-tagged Markdown.
-* **[KeepThread](https://keepthread.jianlanzhiwei.com)** — 100% local Chrome & Edge extension (File System Access API, zero cloud, no `<all_urls>`) that exports and losslessly re-syncs ChatGPT, Claude, Gemini, Perplexity, DeepSeek, Grok, Kimi, and GLM threads straight into your Obsidian Vault while preserving handwritten notes, custom YAML, `#tags`, and `[[backlinks]]`.
-* [**Kunavo ChatGPT Export to Markdown**](https://kunavo.com/tools/chatgpt-export-to-markdown) — Free browser converter for extracted ChatGPT conversation JSON, with saved-branch selection and one-conversation-at-a-time reading for files over 512 MiB.
-* **[Notion-to-Obsidian](https://github.com/connertennery/Notion-to-Obsidian-Converter)** — Strips Notion UUID hashes from filenames and links while fixing CSV databases.
+* **[Kunavo ChatGPT Export to Markdown](https://kunavo.com/tools/chatgpt-export-to-markdown)** — Free browser converter for extracted ChatGPT conversation JSON, with saved-branch selection and one-conversation-at-a-time reading for files over 512 MiB.
 * **[Readwise / Zotero / Hypothesis Scripts](https://github.com/out-of-cheese-error/gooseberry)** — CLI tools (`gooseberry`, etc.) to pull web annotations into Markdown.
-* **[Yarle (Yet Another Rope Ladder from Evernote)](https://github.com/akosbalasko/yarle)** `⭐` — The gold-standard converter for `.enex` exports, preserving tags, creation dates, attachments, and internal links.
+* **[PodLocal](https://github.com/JinghaoZhao/podlocal)** — Local-first Apple Silicon podcast transcriber and interactive reader that exports structured bilingual notes, mindmaps, and timestamped transcripts directly to Obsidian Markdown.
 
 ---
 
