@@ -179,6 +179,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 * **[Local REST API](https://github.com/coddingtonbear/obsidian-local-rest-api)** `🖥️` — Exposes a local HTTPS API allowing external scripts, n8n, Raycast, and AI agents to read/write notes safely.
 * **[Shell Commands](https://github.com/Taitava/obsidian-shellcommands)** `🖥️` — Run OS terminal commands and custom scripts from Obsidian hotkeys or file events.
 * **[BulkPublish](https://github.com/azeemkafridi/obsidian-bulkpublish)** — Publish or schedule the current note or a selection to 15 social networks through BulkPublish, with channels set in frontmatter and embedded images uploaded with the post.
+* **[Chat to Markdown for Obsidian](https://github.com/artyomshimanski/obsidian-chat-to-markdown)** — Renders the Claude dashboards and ChatGPT interactive answers that the Chat to Markdown extension saves as HTML inside the note, in a sandboxed frame, and shows the extension's sync markers as short labels in Live Preview.
 
 ### Read-It-Later, Citations & Sync
 
