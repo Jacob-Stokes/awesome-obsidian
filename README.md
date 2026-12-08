@@ -304,6 +304,7 @@ Migrate existing archives into clean Obsidian-compatible Markdown.
 * **[PageToMD](https://microsoftedge.microsoft.com/addons/detail/oeffejidgackdoldkcnkekgbmcpmbmdd)** — Microsoft Edge extension that clips web pages, including WeChat articles, to clean local Markdown files for an Obsidian vault, with no account and no uploads.
 * **[DayOne JSON to MD](https://github.com/QuantumMobile/DayOne-JSON-to-MD)** — Migrates Day One journal entries, locations, weather metadata, and photos.
 * **[Goodsidian](https://github.com/selfire1/goodsidian)** — Syncs your Goodreads shelves, ratings, and reviews into structured book notes.
+* **[Kunavo ChatGPT Export to Markdown](https://kunavo.com/tools/chatgpt-export-to-markdown)** — Free browser converter for extracted ChatGPT conversation JSON, with saved-branch selection and one-conversation-at-a-time reading for files over 512 MiB.
 * **[Readwise / Zotero / Hypothesis Scripts](https://github.com/out-of-cheese-error/gooseberry)** — CLI tools (`gooseberry`, etc.) to pull web annotations into Markdown.
 * **[PodLocal](https://github.com/JinghaoZhao/podlocal)** — Local-first Apple Silicon podcast transcriber and interactive reader that exports structured bilingual notes, mindmaps, and timestamped transcripts directly to Obsidian Markdown.
 
