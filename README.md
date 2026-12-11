@@ -308,6 +308,7 @@ Migrate existing archives into clean Obsidian-compatible Markdown.
 * **[Kunavo ChatGPT Export to Markdown](https://kunavo.com/tools/chatgpt-export-to-markdown)** — Free browser converter for extracted ChatGPT conversation JSON, with saved-branch selection and one-conversation-at-a-time reading for files over 512 MiB.
 * **[Readwise / Zotero / Hypothesis Scripts](https://github.com/out-of-cheese-error/gooseberry)** — CLI tools (`gooseberry`, etc.) to pull web annotations into Markdown.
 * **[PodLocal](https://github.com/JinghaoZhao/podlocal)** — Local-first Apple Silicon podcast transcriber and interactive reader that exports structured bilingual notes, mindmaps, and timestamped transcripts directly to Obsidian Markdown.
+* **[ThreadDock](https://github.com/Juanwar89/threaddock)** — Open-source Chrome Side Panel extension (`chrome.storage.local`, zero cloud sync) that adds a live Table of Contents and cross-AI folders to ChatGPT, Claude, and Google Gemini, exporting full threads or starred turns only to Obsidian Markdown with YAML frontmatter, GFM tables, fenced code blocks, and LaTeX intact.
 
 ---
 
